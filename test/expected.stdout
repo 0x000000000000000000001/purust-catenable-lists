@@ -1,0 +1,35 @@
+CatQueue
+null should be true for the empty queue
+singleton should create a queue with one element
+length should return the length of the queue
+cons should add an item to the beginning of the queue
+snoc should add an item to the end of the queue
+uncons of the empty queue should be Nothing
+uncons of a queue with left and right lists should remove items properly
+unsnoc of the empty queue should be Nothing
+unsnoc of a queue with left and right queues should remove items properly
+fromFoldable should convert an array into a CatList with the same values
+appending two empty lists should be empty
+foldMap over a queue of monoids should produce the concatenation of the monoids
+foldMap is stack safe
+foldl is stack-safe
+sequence is stack-safe
+functor should correctly map a function over the contents of a CatList
+replicate should produce a CatList with a value repeated
+
+CatList
+null should be true for the empty list
+singleton should create a queue with one element
+length should return the length of the list
+cons should add an item to the beginning of the list
+snoc should add an item to the end of the list
+appending two empty lists should be empty
+uncons of a list with left and right lists should remove items properly
+foldMap over a list of monoids should produce the concatenation of the monoids
+foldMap is stack safe
+(Additive 50005000)
+foldl is stack-safe
+50005000
+fromFoldable should convert an array into a CatList with the same values
+functor should correctly map a function over the contents of a CatList
+replicate should produce a CatList with a value repeated
